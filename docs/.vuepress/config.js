@@ -58,7 +58,10 @@ export default defineUserConfig({
           { text: 'NestJS 项目如何检查 Node.js 版本', link: '/posts/nestjs/nestjs-nodejs-version-check' },
           { text: 'NestJS 使用 Swagger 生成接口文档', link: '/posts/nestjs/nestjs-swagger-knife4j-api-docs' },
           { text: 'NestJS 接入 Logger，并结合 Exception Filter 记录异常日志', link: '/posts/nestjs/nestjs-logger-exception-filter' },
-          { text: 'VSCode REST Client：用 `.http` 文件调试和管理 API', link: '/posts/nestjs/vscode-rest-client' },        ],
+          { text: 'NestJS 如何优雅地实现爬虫功能', link: '/posts/nestjs/nestjs-crawler' },
+          { text: 'NestJS 如何使用定时任务', link: '/posts/nestjs/nestjs-schedule' },
+          { text: 'VSCode REST Client：用 `.http` 文件调试和管理 API', link: '/posts/nestjs/vscode-rest-client' },
+        ],
       },
       {
         text: 'build',
