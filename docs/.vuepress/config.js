@@ -60,6 +60,7 @@ export default defineUserConfig({
           { text: 'NestJS 接入 Logger，并结合 Exception Filter 记录异常日志', link: '/posts/nestjs/nestjs-logger-exception-filter' },
           { text: 'NestJS 如何优雅地实现爬虫功能', link: '/posts/nestjs/nestjs-crawler' },
           { text: 'NestJS 如何使用定时任务', link: '/posts/nestjs/nestjs-schedule' },
+          { text: 'NestJS 如何使用 Docker 部署到服务器', link: '/posts/nestjs/nestjs-docker-deploy' },
           { text: 'VSCode REST Client：用 `.http` 文件调试和管理 API', link: '/posts/nestjs/vscode-rest-client' },
         ],
       },
