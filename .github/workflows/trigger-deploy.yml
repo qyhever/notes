@@ -40,8 +40,8 @@ jobs:
       run: pnpm install
 
     - name: Build project
-      run: pnpm run docs:build
+      run: npm run docs:build
 
     - name: Copy deployment files to server
       run: |
-        rsync -avz --delete docs/.vuepress/dist/ ${{ secrets.SERVER_USER }}@${{ secrets.SERVER_HOST }}:/usr/share/nginx/html/notes/
+        rsync -avz --delete -e "ssh -p ${{ secrets.SERVER_PORT }}" docs/.vuepress/dist/ ${{ secrets.SERVER_USER }}@${{ secrets.SERVER_HOST }}:/usr/share/nginx/html/notes/
