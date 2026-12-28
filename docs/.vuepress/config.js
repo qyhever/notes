@@ -151,14 +151,6 @@ export default defineUserConfig({
         ]
       },
       {
-        text: 'network',
-        collapsible: true,
-        children: [
-          { text: 'git-via-https', link: '/posts/network/git-via-https' },
-          { text: 'github-push-fail', link: '/posts/network/github-push-fail' },
-        ]
-      },
-      {
         text: 'nginx',
         collapsible: true,
         children: [
