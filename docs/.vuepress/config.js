@@ -154,7 +154,6 @@ export default defineUserConfig({
         text: 'network',
         collapsible: true,
         children: [
-          { text: 'best-proxy-way', link: '/posts/network/best-proxy-way' },
           { text: 'git-via-https', link: '/posts/network/git-via-https' },
           { text: 'github-push-fail', link: '/posts/network/github-push-fail' },
         ]
